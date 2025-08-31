@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contatos • ARENA ALERY</title>
+  <style>
+
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #E0F7FA;
+      color: #1B1B1B;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* cores */
+    :root {
+      --cor-principal: #008080;       
+      --cor-secundaria: #004D4D;     
+      --cor-destaque: #40E0D0;        
+      --cor-clara: #ffffff;          
+      --cor-hover: #006666;           
+    }
+
+
+    /* Cabeçalho */
+    header {
+      background-color: var(--cor-principal);
+      color: var(--cor-clara);
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: var(--cor-clara);
+      padding: 0.75rem 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      background-color: var(--cor-hover);
+      color: var(--cor-clara);
+      outline: none;
+    }
+
+    /* Contatos */
+    #contatos {
+      padding: 2rem 1rem;
+      background-color: #E0F7FA;
+      text-align: center;
+    }
+
+    #contatos h2 {
+      font-size: 2rem;
+      color: var(--cor-secundaria);
+      margin-bottom: 1.5rem;
+    }
+
+    #contatos p {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    #contatos a {
+      color: var(--cor-principal);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    #contatos a:hover {
+      color: var(--cor-hover);
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: var(--cor-secundaria);
+      color: var(--cor-clara);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ARENA ALERY</h1>
+    <nav>
+      <a href="index.html">Início</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="contatos">
+      <h2>Fale Conosco</h2>
+      <p>Email: <a href="mailto:contato@arenaalery.com">contato@arenaalery.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/arenaalery" target="_blank">@arenaalery</a></p>
+      <p>Facebook: <a href="https://facebook.com/arenaalery" target="_blank">/arenaalery</a></p>
+      <p>Telefone: <a href="tel:+556240028922">(62) 4002-8922</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ARENA ALERY • Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>

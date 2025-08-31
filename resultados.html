@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resultados - ARENA ALERY</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+
+    #resultados {
+      padding: 2rem 1rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .resultado-card {
+      display: flex;
+      align-items: center;
+      background-color: var(--cor-clara);
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 80, 80, 0.1);
+      gap: 1rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .resultado-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0, 80, 80, 0.2);
+    }
+
+    .resultado-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .resultado-dados {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .resultado-dados h3 {
+      margin: 0;
+      color: var(--cor-secundaria);
+    }
+
+    .resultado-dados p {
+      margin: 0;
+    }
+
+    @media (max-width: 900px) {
+      #resultados {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>ARENA ALERY</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="atualizacoes.html">Atualizações</a>
+      <a href="categorias.html">Categorias</a>
+      <a href="resultados.html">Resultados</a>
+      <a href="comentarios.html">Comentários</a>
+    </nav>
+  </header>
+  
+  <main>
+    <section id="resultados">
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/football2.png" alt="Futebol" />
+        <div class="ultimos-jogos">
+          <h3>Últimos Jogos</h3>
+          <p>Masculino: Flamengo 3 x 2 Palmeiras</p>
+          <p>Feminino: Corinthians 2 x 1 Santos</p>
+        </div>
+      </div>
+
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/volleyball.png" alt="Vôlei" />
+        <div class="resultado-dados">
+          <h3>Vôlei</h3>
+          <p>Masculino: Sada Cruzeiro 3 x 1 Minas Tênis Clube</p>
+          <p>Feminino: Praia Clube 3 x 2 Osasco Audax</p>
+        </div>
+      </div>
+
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/basketball.png" alt="Basquete" />
+        <div class="resultado-dados">
+          <h3>Basquete</h3>
+          <p>Masculino: Flamengo 89 x 85 Corinthians</p>
+          <p>Feminino:  Sampaio Basquete 78 x 74 Vera Cruz Campinas</p>
+        </div>
+      </div>
+
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/handball.png" alt="Handebol" />
+        <div class="resultado-dados">
+          <h3>Handebol</h3>
+          <p>Masculino: EC Pinheiros 28 x 24 São Caetano</p>
+          <p>Feminino: UnC Concórdia 22 x 21 Blumenau</p>
+        </div>
+      </div>
+
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/tennis.png" alt="Tênis" />
+        <div class="resultado-dados">
+          <h3>Tênis</h3>
+          <p>Masculino: Novak Djokovic 6/3 7/5 Carlos Alcaraz</p>
+          <p>Feminino: Iga Świątek 6/4 6/2 Aryna Sabalenka</p>
+        </div>
+      </div>
+
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/running.png" alt="Atletismo" />
+        <div class="resultado-dados">
+          <h3>Atletismo</h3>
+          <p>Masculino: 100m rasos - Fred Kerley 9,84 s</p>
+          <p>Feminino: 100m rasos - Shelly-Ann Fraser-Pryce 10,73 s</p>
+        </div>
+      </div>
+
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/swimming.png" alt="Natação" />
+        <div class="resultado-dados">
+          <h3>Natação</h3>
+          <p>Masculino: 200m livre - David Popovici 1:44,8</p>
+          <p>Feminino: 200m livre - Ariarne Titmus 1:54,9</p>
+        </div>
+      </div>
+
+      <div class="resultado-card">
+        <img src="https://img.icons8.com/color/96/mma.png" alt="MMA" />
+        <div class="resultado-dados">
+          <h3>MMA</h3>
+          <p>Masculino:  Israel Adesanya 3 x 0 Alex Pereira - Decisão Unânime</p>
+          <p>Feminino: Valentina Shevchenko 1 x 0 Taila Santos - Finalização</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ARENA ALERY • Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>

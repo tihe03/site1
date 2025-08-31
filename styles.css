@@ -1,0 +1,342 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #E0F7FA;
+  color: #002F2F;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Variáveis de cores */
+:root {
+  --cor-principal: #008080;
+  --cor-secundaria: #004D4D;
+  --cor-destaque: #40E0D0;
+  --cor-clara: #ffffff;
+  --cor-hover: #006666;
+  --cor-next: #00BFA5;
+  --cor-next-hover: #008C80;
+}
+
+/* Cabeçalho */
+header {
+  background-color: var(--cor-principal);
+  color: var(--cor-clara);
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Navegação */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: var(--cor-clara);
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--cor-destaque);
+  outline: none;
+  color: var(--cor-clara);
+}
+
+/* notícias interativas */
+.destaque {
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.noticia-container {
+  position: relative;
+  max-width: 900px;
+  width: 100%;
+  margin: auto;
+}
+
+.noticia-principal {
+  text-align: center;
+}
+
+.noticia-principal h2 {
+  font-size: 1.8rem;
+  color: var(--cor-secundaria);
+  margin-top: 1rem;
+}
+
+.noticia-principal p {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  color: #003838;
+}
+
+.noticia-img {
+  width: 100%;
+  max-width: 750px; 
+  height: auto;
+  display: block;
+  margin: auto; 
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 80, 80, 0.3);
+}
+
+/* Botões Next */
+.btn-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: var(--cor-next);
+  color: var(--cor-clara);
+  border: none;
+  padding: 1rem 1.4rem;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 80, 80, 0.3);
+  transition: transform 0.2s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-nav:hover {
+  background-color: var(--cor-next-hover);
+  transform: scale(1.2) translateY(-50%);
+  box-shadow: 0 6px 18px rgba(0, 80, 80, 0.5);
+}
+
+#prevNoticia {
+  left: -50px;
+}
+
+#nextNoticia {
+  right: -50px;
+}
+
+/* Ajuste em telas grandes */
+@media (min-width: 1200px) {
+  .btn-nav {
+    font-size: 2.5rem;
+    padding: 1.2rem 1.6rem;
+  }
+
+  #prevNoticia {
+    left: -70px;
+  }
+
+  #nextNoticia {
+    right: -70px;
+  }
+}
+
+/* Categorias */
+.grid-categorias {
+  padding: 2rem 1rem;
+  background-color: var(--cor-clara);
+}
+
+.grid-categorias h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  background-color: #E0F7FA;
+  border-radius: 10px;
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+.card:focus {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 80, 80, 0.2);
+  cursor: pointer;
+}
+
+.card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--cor-secundaria);
+  margin-top: 0.3rem;
+}
+
+.cards-container a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Tabela de Resultados */
+.tabela-resultados {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.tabela-resultados thead {
+  background-color: var(--cor-principal);
+  color: var(--cor-clara);
+}
+
+.tabela-resultados th,
+.tabela-resultados td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.tabela-resultados tr:nth-child(even) {
+  background-color: #f9f9f9;
+  color: #002F2F;
+}
+
+.tabela-resultados tr:hover td {
+  background-color: var(--cor-destaque);
+  color: var(--cor-secundaria);
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* resultados e contatos */
+#resultados,
+#contatos {
+  padding: 2rem 1rem;
+  background-color: var(--cor-clara);
+  margin-top: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 80, 80, 0.1);
+}
+
+#resultados h2,
+#contatos h2 {
+  color: var(--cor-secundaria);
+  margin-bottom: 1rem;
+}
+
+/* Contatos */
+#contatos a {
+  color: var(--cor-principal);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#contatos a:hover,
+#contatos a:focus {
+  text-decoration: underline;
+  color: var(--cor-destaque);
+}
+
+/* Rodapé */
+footer {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-clara);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: auto; 
+}
+
+/* Responsivo */
+@media (min-width: 600px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .cards-container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .destaque {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .noticia-principal {
+    flex: 2;
+  }
+
+  .ultimas-atualizacoes {
+    flex: 1;
+    max-width: none;
+  }
+}
+
+/* Últimas Atualizações */
+.ultimas-atualizacoes-page {
+  background-color: #f9f9f9;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.ultimas-atualizacoes-page h2 {
+  font-size: 2rem;
+  color: var(--cor-secundaria);
+  margin-bottom: 2rem;
+}
+
+.ultimas-atualizacoes-page ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0;
+}
+
+.ultimas-atualizacoes-page li {
+  font-size: 1rem;
+  color: #003838;
+  background-color: var(--cor-clara);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 80, 80, 0.2);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.ultimas-atualizacoes-page li strong {
+  color: var(--cor-principal);
+}
+
+.ultimas-atualizacoes-page li em {
+  font-style: italic;
+  color: var(--cor-secundaria);
+}

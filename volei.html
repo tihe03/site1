@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vôlei • ARENA ALERY</title>
+  <style>
+
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #F3F3F3;
+      color: #1B1B1B;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* cores */
+    :root {
+      --cor-principal: #FFA500;
+      --cor-secundaria: #CC8400; 
+      --cor-destaque: #FFD580; 
+      --cor-clara: #ffffff;
+      --cor-hover: #FFB733; 
+    }
+
+    /* Cabeçalho */
+    header {
+      background-color: var(--cor-principal);
+      color: var(--cor-clara);
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: var(--cor-clara);
+      padding: 0.75rem 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      background-color: var(--cor-destaque);
+      color: var(--cor-clara);
+      outline: none;
+    }
+
+    /* Notícias */
+    .noticias {
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    .noticias h2 {
+      font-size: 1.8rem;
+      color: var(--cor-secundaria);
+      margin-bottom: 2rem;
+    }
+
+    .noticias-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .noticia {
+      background-color: var(--cor-clara);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 80, 80, 0.2);
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .noticia h3 {
+      font-size: 1.5rem;
+      color: var(--cor-principal);
+      margin-bottom: 0.8rem;
+    }
+
+    .noticia p {
+      font-size: 1rem;
+      color: #003838;
+    }
+
+    .noticia:hover {
+      transform: scale(1.02);
+      background-color: var(--cor-destaque);
+    }
+
+    /* Competições Internacionais */
+    .destaques-internacionais {
+      padding: 2rem 1rem;
+      background-color: #f0fdfd;
+    }
+
+    .destaques-internacionais h2 {
+      font-size: 1.8rem;
+      color: var(--cor-secundaria);
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .competicoes {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .competicao {
+      background-color: var(--cor-clara);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 80, 80, 0.2);
+      transition: transform 0.2s ease;
+    }
+
+    .competicao:hover {
+      transform: scale(1.02);
+      background-color: var(--cor-destaque);
+    }
+
+    .competicao h3 {
+      font-size: 1.2rem;
+      color: var(--cor-principal);
+      margin-bottom: 0.8rem;
+    }
+
+    .competicao p {
+      font-size: 1rem;
+      color: #003838;
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: var(--cor-secundaria);
+      color: var(--cor-clara);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+
+    /* Responsivo */
+    @media (min-width: 768px) {
+      .noticias-lista,
+      .competicoes {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+      }
+
+      .noticia, .competicao { flex: 1 1 calc(50% - 1rem); }
+    }
+
+    @media (min-width: 1200px) {
+      .noticia, .competicao { flex: 1 1 calc(33% - 1rem); }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ARENA ALERY</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="atualizacoes.html">Atualizações</a>
+      <a href="categorias.html">Categorias</a>
+      <a href="resultados.html">Resultados</a>
+    </nav>
+  </header>
+
+  <section class="noticias">
+    <h2>Últimos Jogos de Vôlei</h2>
+    <div class="noticias-lista">
+      <div class="noticia">
+        <h3>Brasil 3x2 Argentina</h3>
+        <p>Jogo emocionante com uma virada histórica no 5º set. A seleção brasileira mostrou sua força e garantiu a vitória nas semifinais do Campeonato Panamericano.</p>
+      </div>
+      <div class="noticia">
+        <h3>Itália 1x3 Polônia</h3>
+        <p>A seleção polonesa surpreendeu todos com um desempenho impressionante, vencendo a tradicional equipe italiana na Liga Mundial.</p>
+      </div>
+      <div class="noticia">
+        <h3>Japão 2x3 França</h3>
+        <p>Em um confronto disputado, a França levou a melhor, destacando-se com grandes defesas e ataques poderosos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="destaques-internacionais">
+    <h2>Competições Internacionais</h2>
+    <div class="competicoes">
+      <div class="competicao">
+        <h3>Campeonato Mundial de Vôlei 2025</h3>
+        <p>O Campeonato Mundial de Vôlei de 2025 será realizado no Japão. Seleções como Brasil, Polônia, Estados Unidos e Rússia são favoritas para o título.</p>
+      </div>
+      <div class="competicao">
+        <h3>Liga das Nações de Vôlei</h3>
+        <p>A Liga das Nações de Vôlei 2025 contará com os maiores times do mundo se enfrentando. Um evento crucial para preparar as equipes para os Jogos Olímpicos.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ARENA ALERY • Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>

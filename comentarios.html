@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comentários - Arena Alery</title>
+  <style>
+    :root {
+      --cor-principal: #008080;
+      --cor-secundaria: #004D4D;
+      --cor-destaque: #40E0D0;
+      --cor-fundo: #E0F7FA;
+      --cor-clara: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--cor-fundo);
+      color: var(--cor-secundaria);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--cor-principal);
+      color: var(--cor-clara);
+      padding: 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: var(--cor-clara);
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--cor-destaque);
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--cor-secundaria);
+      margin-top: 2rem;
+    }
+
+    .form-comentarios {
+      background-color: var(--cor-clara);
+      max-width: 700px;
+      margin: 2rem auto;
+      padding: 2rem 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 80, 80, 0.1);
+    }
+
+    .form-comentarios form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-comentarios input,
+    .form-comentarios textarea {
+      padding: 0.75rem;
+      border: 1px solid var(--cor-secundaria);
+      border-radius: 6px;
+      font-size: 1rem;
+      resize: none;
+    }
+
+    .form-comentarios button {
+      background-color: var(--cor-principal);
+      color: var(--cor-clara);
+      border: none;
+      padding: 0.75rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .form-comentarios button:hover {
+      background-color: var(--cor-destaque);
+    }
+
+    .comentarios-container {
+      max-width: 700px;
+      margin: 2rem auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .comentario {
+      background-color: var(--cor-clara);
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .comentario span {
+      display: block;
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      background-color: var(--cor-secundaria);
+      color: var(--cor-clara);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>ARENA ALERY</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="atualizacoes.html">Atualizações</a>
+      <a href="categorias.html">Categorias</a>
+      <a href="resultados.html">Resultados</a>
+      <a href="comentarios.html">Comentários</a>
+    </nav>
+  </header>
+
+<section class="form-comentarios">
+  <h2>Deixe seu comentário</h2>
+  <form id="comentario-form">
+    <input type="text" id="nome" placeholder="Seu nome" required>
+    <textarea id="comentario" placeholder="Seu comentário" rows="4" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<section class="comentarios-container" id="comentarios-lista">
+</section>
+
+<footer>
+  <p>&copy; 2025 Arena Alery. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const form = document.getElementById("comentario-form");
+  const lista = document.getElementById("comentarios-lista");
+
+  form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const nome = document.getElementById("nome").value;
+    const comentarioTexto = document.getElementById("comentario").value;
+
+    const novoComentario = document.createElement("div");
+    novoComentario.classList.add("comentario");
+    novoComentario.innerHTML = `
+      <p>${comentarioTexto}</p>
+      <span>- ${nome}</span>
+    `;
+
+    lista.prepend(novoComentario); 
+
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
